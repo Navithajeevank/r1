@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content%}
+<div class="card">
+<h2>Delete Task</h2>
+
+<div class="dlt">
+<p>Are you sure you want to delete "{{ task.title }}"?</p>
+<form method="post">
+  {% csrf_token %}
+  <button type="submit" class="btn btn-red">Yes, delete</button>
+  <a href="{% url 'task_list' %}">Cancel</a>
+</form>
+</div>
+
+</div>
+        {% endblock %}

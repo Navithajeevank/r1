@@ -1,0 +1,180 @@
+/* 🌟 Global Styles */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌟 Card Layout */
+.card {
+  max-width: 600px;
+  margin: 60px auto;
+  background-color: #cbe2f0;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* 🌟 Headings */
+h2, h3 {
+  color: #102362;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* 🌟 Form Elements */
+form {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form label {
+  font-weight: bold;
+  color: #333;
+}
+
+form input[type="text"] {
+  width: 60%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-left: 10px;
+}
+
+/* 🌟 Buttons */
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  transition: background-color 0.3s ease;
+  margin: 5px;
+  border: none;
+}
+.btn-primary{
+    color: rgb(155, 155, 155);
+}
+.btn-green {
+  background-color: #28a745;
+}
+.btn-green:hover {
+  background-color: #218838;
+}
+
+.btn-red {
+  background-color: #dc3545;
+}
+.btn-red:hover {
+  background-color: #c82333;
+}
+
+/* 🌟 Task List */
+ul {
+  list-style-type: disc;
+  padding-left: 40px;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* 🌟 Navbar */
+nav {
+  background-color: #4d6393;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+}
+
+nav h1 {
+  color: white;
+  margin-right: auto;
+  font-size: 24px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* Task list layout */
+.task-list {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  background-color: #eaf2f8;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.task-title {
+  font-size: 16px;
+  color: #333;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-header {
+  display: flex;
+  justify-content: center;   
+  align-items: center;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.task-header .task-title {
+  margin: 0;
+  font-size: 24px;
+  color: #102362;
+  text-align: center;
+  flex: 1; /* allows heading to stay centered */
+}
+
+.task-header .btn-green {
+  position: absolute;
+  right: 0; /* pushes Add Task button to the right */
+}
+
+
+.dlt{
+      background-color: #eaf2f8;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.save{
+    background-color: #4d6393;
+     padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  border: none;
+}

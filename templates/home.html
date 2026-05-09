@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+
+<h2>Quick Add Task</h2>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit" class="btn btn-green">Add Task</button>
+</form>
+
+<h3>Your Tasks</h3>
+<ul>
+  {% for task in tasks %}
+       <li class="task-item">
+        <span class="task-title">
+
+{{ task.title }} - {% if task.completed %}Done{% else %}Pending{% endif %}  </span></li>
+  {% empty %}
+    <p>No tasks yet!</p>
+  {% endfor %}
+</ul>
+</div>
+{% endblock %}

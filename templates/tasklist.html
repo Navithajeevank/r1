@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content%}
+<div class="card">
+<div class="task-header">
+<h2 class="class-title">Manage Tasks</h2>
+<a href="{% url 'task_create' %}" class="btn btn-primary">+Add Task</a>
+ </div>
+<ul>
+  {% for task in tasks %}
+   <li class="task-item">
+        <span class="task-title">
+          {{ task.title }} - {% if task.completed %}Done{% else %}Pending{% endif %}
+        </span>
+        <span class="task-actions">
+          <a href="{% url 'task_update' task.pk %}" class="btn btn-green">Edit</a>
+          <a href="{% url 'task_delete' task.pk %}" class="btn btn-red">Delete</a>
+        </span>
+      </li>
+
+  {% endfor %}
+</ul>
+</div>
+        {% endblock %}
